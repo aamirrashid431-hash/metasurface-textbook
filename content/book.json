@@ -1,0 +1,201 @@
+{
+  "title": "Electromagnetic Metasurfaces: Theory, Design, and Performance Engineering",
+  "subtitle": "An Open Graduate & Research Textbook for RF, Microwave, Millimeter-Wave, Terahertz, and Optical Regimes",
+  "author": "Dr. Aamir Rashid",
+  "affiliation": "Faculty of Electronics and Electrical Engineering, University of Engineering and Technology (UET) Taxila",
+  "edition": "1st Open Edition",
+  "language": "en-US",
+  "conventions": {
+    "time_harmonic": "e^{+j\\omega t}",
+    "orthography": "US English (IEEE style)",
+    "metapedia_base_url": "https://aamirrashid431-hash.github.io/metapedia/",
+    "metalab_base_url": "https://aamirrashid431-hash.github.io/metalab/"
+  },
+  "frontmatter": [
+    {
+      "id": "preface",
+      "file": "content/frontmatter/00-preface-and-conventions.md",
+      "title": "Preface, Notation & Design Philosophy"
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "number": "I",
+      "title": "Electromagnetic Foundations, Sheet Models & Physical Limits",
+      "chapters": [
+        {
+          "id": "ch01",
+          "number": 1,
+          "slug": "electromagnetic-foundations",
+          "file": "content/chapters/ch01-electromagnetic-foundations.md",
+          "title": "Electromagnetic Foundations & Wave Representations"
+        },
+        {
+          "id": "ch02",
+          "number": 2,
+          "slug": "sheet-models-and-gstcs",
+          "file": "content/chapters/ch02-sheet-models-and-gstcs.md",
+          "title": "Sheet Boundary Models, GSTCs & Constitutive Tensors"
+        },
+        {
+          "id": "ch03",
+          "number": 3,
+          "slug": "fundamental-physical-limits",
+          "file": "content/chapters/ch03-fundamental-physical-limits.md",
+          "title": "Passivity, Causality & Fundamental Physical Limits"
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "number": "II",
+      "title": "Meta-Atoms, Materials & Computational Electromagnetics",
+      "chapters": [
+        {
+          "id": "ch04",
+          "number": 4,
+          "slug": "unit-cell-architectures-and-materials",
+          "file": "content/chapters/ch04-unit-cell-architectures-and-materials.md",
+          "title": "Unit-Cell Architecture Taxonomy, Materials & Fabrication-Aware Design"
+        },
+        {
+          "id": "ch05",
+          "number": 5,
+          "slug": "periodic-structures-and-floquet-analysis",
+          "file": "content/chapters/ch05-periodic-structures-and-floquet-analysis.md",
+          "title": "Periodic Structures, Bloch–Floquet Analysis & Diffraction"
+        },
+        {
+          "id": "ch06",
+          "number": 6,
+          "slug": "numerical-simulation-and-parameter-retrieval",
+          "file": "content/chapters/ch06-numerical-simulation-and-parameter-retrieval.md",
+          "title": "Numerical Simulation Methodologies & Parameter Retrieval"
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "number": "III",
+      "title": "Functional Metasurfaces & System Applications",
+      "chapters": [
+        {
+          "id": "ch07",
+          "number": 7,
+          "slug": "filtering-absorbing-and-polarization-surfaces",
+          "file": "content/chapters/ch07-filtering-absorbing-and-polarization-surfaces.md",
+          "title": "Frequency-Selective, Absorbing & Polarization-Control Metasurfaces"
+        },
+        {
+          "id": "ch08",
+          "number": 8,
+          "slug": "wavefront-shaping-lenses-and-holography",
+          "file": "content/chapters/ch08-wavefront-shaping-lenses-and-holography.md",
+          "title": "Wavefront Shaping, Metalenses & Holographic Metasurfaces"
+        },
+        {
+          "id": "ch09",
+          "number": 9,
+          "slug": "antennas-and-aperture-engineering",
+          "file": "content/chapters/ch09-antennas-and-aperture-engineering.md",
+          "title": "Antenna & Aperture Engineering: Reflectarrays, Transmitarrays & Leaky-Wave Surfaces"
+        },
+        {
+          "id": "ch10",
+          "number": 10,
+          "slug": "reconfigurable-programmable-and-spacetime-surfaces",
+          "file": "content/chapters/ch10-reconfigurable-programmable-and-spacetime-surfaces.md",
+          "title": "Reconfigurable, Programmable, RIS & Space-Time Metasurfaces"
+        },
+        {
+          "id": "ch11",
+          "number": 11,
+          "slug": "scattering-guided-wave-imaging-and-sensing",
+          "file": "content/chapters/ch11-scattering-guided-wave-imaging-and-sensing.md",
+          "title": "Scattering Control, Surface Waves, Computational Imaging & Sensing"
+        },
+        {
+          "id": "ch12",
+          "number": 12,
+          "slug": "energy-thermal-nonlinear-optical-and-topological",
+          "file": "content/chapters/ch12-energy-thermal-nonlinear-optical-and-topological.md",
+          "title": "Emerging Frontiers: Energy Harvesting, Thermal, Nonlinear, Nanophotonic & Topological Metasurfaces"
+        }
+      ]
+    },
+    {
+      "id": "part-4",
+      "number": "IV",
+      "title": "Performance Engineering, Optimization & Experimental Validation",
+      "chapters": [
+        {
+          "id": "ch13",
+          "number": 13,
+          "slug": "performance-metrics-power-and-dispersion",
+          "file": "content/chapters/ch13-performance-metrics-power-and-dispersion.md",
+          "title": "Performance Metric Architecture, Power Accounting & Dispersion Analysis"
+        },
+        {
+          "id": "ch14",
+          "number": 14,
+          "slug": "optimization-inverse-design-and-robustness",
+          "file": "content/chapters/ch14-optimization-inverse-design-and-robustness.md",
+          "title": "Optimization, Inverse Design, Machine Learning & Tolerance Engineering"
+        },
+        {
+          "id": "ch15",
+          "number": 15,
+          "slug": "measurement-and-experimental-validation",
+          "file": "content/chapters/ch15-measurement-and-experimental-validation.md",
+          "title": "Measurement Methodologies, Simulation Correlation & Diagnostics"
+        },
+        {
+          "id": "ch16",
+          "number": 16,
+          "slug": "benchmarking-novelty-and-reproducibility",
+          "file": "content/chapters/ch16-benchmarking-novelty-and-reproducibility.md",
+          "title": "Literature Benchmarking, Research Novelty & Reproducibility"
+        }
+      ]
+    }
+  ],
+  "backmatter": [
+    {
+      "id": "appendix-a",
+      "label": "Appendix A",
+      "file": "content/backmatter/appendix-a-checklists.md",
+      "title": "Master Design, Validation & Reporting Checklists"
+    },
+    {
+      "id": "appendix-b",
+      "label": "Appendix B",
+      "file": "content/backmatter/appendix-b-templates-and-plots.md",
+      "title": "Performance Evaluation Templates & Recommended Plots"
+    },
+    {
+      "id": "appendix-c",
+      "label": "Appendix C",
+      "file": "content/backmatter/appendix-c-validation-ladder.md",
+      "title": "End-to-End Seven-Level Validation Ladder"
+    },
+    {
+      "id": "appendix-d",
+      "label": "Appendix D",
+      "file": "content/backmatter/appendix-d-application-index.md",
+      "title": "Master Application Taxonomy & Cross-Reference Index"
+    },
+    {
+      "id": "glossary",
+      "label": "Glossary",
+      "file": "content/backmatter/glossary.md",
+      "title": "Master Glossary of Metasurface Theory, Design & Measurement Terms"
+    },
+    {
+      "id": "bibliography",
+      "label": "Bibliography",
+      "file": "content/backmatter/bibliography.md",
+      "title": "Verified Bibliography & Further Reading"
+    }
+  ]
+}

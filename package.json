@@ -1,0 +1,13 @@
+{
+  "name": "metasurface-textbook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Electromagnetic Metasurfaces: Theory, Design, and Performance Engineering — Open Graduate & Research Textbook",
+  "scripts": {
+    "validate": "node scripts/validate-manuscript.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
