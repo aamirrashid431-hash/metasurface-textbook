@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" role="img" aria-labelledby="fig5-title fig5-desc">
+  <title id="fig5-title">Spatially Fed Reflectarray Geometry and Reconfigurable Intelligent Surface Link Geometry</title>
+  <desc id="fig5-desc">Two-panel diagram: left shows an offset-fed reflectarray illustrating feed distance |r_n - r_f|, aperture diameter D, focal distance f, and collimated beam u_0; right shows an RIS wireless channel with transmitter distance d_t, receiver distance d_r, and far-field product-distance scaling.</desc>
+  <defs>
+    <marker id="arB5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 z" fill="#2A5480"/>
+    </marker>
+    <marker id="arG5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 z" fill="#1B6B4A"/>
+    </marker>
+    <marker id="arO5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 z" fill="#8C6D3F"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="330" rx="10" fill="#FAF9F6" stroke="#E6E3DC" stroke-width="1.5"/>
+
+  <!-- Left Panel: Reflectarray -->
+  <rect x="20" y="20" width="410" height="290" rx="8" fill="#FFFFFF" stroke="#E6E3DC"/>
+  <text x="225" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="600" fill="#162647">(a) Spatially Fed Reflectarray Phase Compensation</text>
+
+  <!-- Aperture plate -->
+  <rect x="64" y="236" width="320" height="14" rx="2" fill="#162647"/>
+  <!-- Meta-atom cells -->
+  <g fill="#DFC89F">
+    <rect x="74" y="232" width="18" height="5"/><rect x="102" y="232" width="18" height="5"/>
+    <rect x="130" y="232" width="18" height="5"/><rect x="158" y="232" width="18" height="5"/>
+    <rect x="186" y="232" width="18" height="5"/><rect x="214" y="232" width="18" height="5"/>
+    <rect x="242" y="232" width="18" height="5"/><rect x="270" y="232" width="18" height="5"/>
+    <rect x="298" y="232" width="18" height="5"/><rect x="326" y="232" width="18" height="5"/>
+    <rect x="354" y="232" width="18" height="5"/>
+  </g>
+  <text x="224" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#4A5568">Aperture Diameter D (cells at r_n)</text>
+
+  <!-- Feed horn -->
+  <polygon points="150,86 176,86 184,108 142,108" fill="#2A5480" stroke="#162647" stroke-width="1.2"/>
+  <text x="115" y="96" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#2A5480">Feed r_f</text>
+
+  <!-- Rays from feed -->
+  <line x1="163" y1="108" x2="90" y2="230" stroke="#2A5480" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arB5)"/>
+  <line x1="163" y1="108" x2="223" y2="230" stroke="#2A5480" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arB5)"/>
+  <line x1="163" y1="108" x2="345" y2="230" stroke="#2A5480" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arB5)"/>
+  <text x="260" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#2A5480">|r_n − r_f|</text>
+
+  <!-- Collimated outgoing rays -->
+  <line x1="111" y1="230" x2="178" y2="120" stroke="#1B6B4A" stroke-width="2" marker-end="url(#arG5)"/>
+  <line x1="223" y1="230" x2="290" y2="120" stroke="#1B6B4A" stroke-width="2.2" marker-end="url(#arG5)"/>
+  <line x1="335" y1="230" x2="402" y2="120" stroke="#1B6B4A" stroke-width="2" marker-end="url(#arG5)"/>
+  <text x="342" y="112" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#1B6B4A">Collimated Beam û₀</text>
+
+  <rect x="44" y="276" width="362" height="24" rx="4" fill="#EEF3F8"/>
+  <text x="225" y="292" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#162647">φ_n = k₀(|r_n − r_f| − û₀·r_n) + φ₀  (e^{+jωt})</text>
+
+  <!-- Right Panel: RIS Link Geometry -->
+  <rect x="450" y="20" width="410" height="290" rx="8" fill="#FFFFFF" stroke="#E6E3DC"/>
+  <text x="655" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="600" fill="#162647">(b) RIS Cascaded Channel &amp; B-Bit Coding</text>
+
+  <!-- RIS Panel at top -->
+  <rect x="575" y="76" width="160" height="22" rx="3" fill="#162647"/>
+  <g fill="#DFC89F">
+    <rect x="583" y="82" width="12" height="10"/><rect x="601" y="82" width="12" height="10"/>
+    <rect x="619" y="82" width="12" height="10"/><rect x="637" y="82" width="12" height="10"/>
+    <rect x="655" y="82" width="12" height="10"/><rect x="673" y="82" width="12" height="10"/>
+    <rect x="691" y="82" width="12" height="10"/><rect x="709" y="82" width="12" height="10"/>
+  </g>
+  <text x="655" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#162647">RIS Aperture (N elements, B-bit)</text>
+
+  <!-- Obstruction between TX and RX -->
+  <rect x="625" y="185" width="60" height="58" rx="4" fill="#E6E3DC" stroke="#94A3B8"/>
+  <text x="655" y="218" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#647182">Blocked</text>
+
+  <!-- TX -->
+  <circle cx="500" cy="218" r="18" fill="#EEF3F8" stroke="#2A5480" stroke-width="2"/>
+  <text x="500" y="222" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#2A5480">TX</text>
+
+  <!-- RX -->
+  <circle cx="810" cy="218" r="18" fill="#EBF5F0" stroke="#1B6B4A" stroke-width="2"/>
+  <text x="810" y="222" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#1B6B4A">RX</text>
+
+  <!-- Incident and Reflected links -->
+  <line x1="514" y1="204" x2="646" y2="103" stroke="#2A5480" stroke-width="2.2" marker-end="url(#arB5)"/>
+  <text x="562" y="144" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#2A5480">d_t (G_t)</text>
+
+  <line x1="664" y1="103" x2="796" y2="204" stroke="#1B6B4A" stroke-width="2.2" marker-end="url(#arG5)"/>
+  <text x="752" y="144" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#1B6B4A">d_r (G_r)</text>
+
+  <rect x="474" y="258" width="362" height="42" rx="4" fill="#FDF6E7" stroke="#DFC89F"/>
+  <text x="655" y="275" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#162647">Far-field: P_r ∝ N²·|Γ|²·η_q(B) / (d_t² · d_r²)</text>
+  <text x="655" y="292" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#8C6D3F">Quantization loss: 1-bit = 3.92 dB · 2-bit = 0.91 dB · 3-bit = 0.22 dB</text>
+</svg>

@@ -67,14 +67,14 @@ This repository uses a zero-dependency Node.js validation gate (`scripts/validat
 - Every chapter includes Learning Objectives, Worked Examples, and End-of-Chapter Problems
 
 ```bash
-npm run validate
-# or directly:
-node scripts/validate-manuscript.mjs
+npm run validate   # Audit frontmatter, KaTeX math, US English, citations & pedagogical gates
+npm run build      # Compile complete interactive web textbook into dist/
 ```
 
 ---
 
-## Roadmap
+## Live Site & Architecture
 
-- **Stage 1 (Complete):** Clean, deduplicated, $e^{+j\omega t}$-consistent 16-chapter graduate manuscript with fundamental physical bounds, worked examples, end-of-chapter problems, unified glossary, and DOI-verified bibliography.
-- **Stage 2 (Next):** Zero-dependency static web textbook generator (`scripts/build-book.mjs` + GitHub Pages deployment) featuring KaTeX rendering, custom vector SVG diagrams, interactive engineering calculators (Floquet grating-lobe cone, Rozanov bound checker, Huygens/GSTC explorer, $B$-bit RIS quantization & link budget), full-text search, dark/light scholarly reader, and persistent interactive checklists.
+- **Live Web Textbook (GitHub Pages):** https://aamirrashid431-hash.github.io/metasurface-textbook/
+- **Zero-dependency static build (`scripts/build-book.mjs`):** Compiles the cover portal, preface, 16 chapters, 6 appendices, 6 custom vector SVG figures, 5 interactive physics labs (`/labs/` + embedded inside Chapters 2, 3, 5, 7, and 10), client-side full-text search (`search-index.json`), persistent interactive checklists (`localStorage` + Markdown report export), dark/light scholarly reader, and per-chapter DOI-linked references.
+- **Automatic deployment:** Every push to `main` runs `npm run validate && npm run build` via `.github/workflows/deploy.yml` and publishes `dist/` to GitHub Pages.

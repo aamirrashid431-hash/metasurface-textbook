@@ -1,0 +1,398 @@
+{
+  "C01": {
+    "title": "Surface Equivalence Principle (Love's Equivalence)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/surface-equivalence-principle-love-s-equivalence/"
+  },
+  "C02": {
+    "title": "Sheet Impedance & Surface Admittance Boundary Conditions (IBC)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/sheet-impedance-surface-admittance-boundary-conditions-ibc/"
+  },
+  "C03": {
+    "title": "Metafilms (Cermet) vs. Metascreens (Fishnet) Topology",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/metafilms-cermet-vs-metascreens-fishnet-topology/"
+  },
+  "C04": {
+    "title": "Generalized Sheet Transition Conditions (GSTCs)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/generalized-sheet-transition-conditions-gstcs/"
+  },
+  "C05": {
+    "title": "Surface Susceptibility Tensors",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/surface-susceptibility-tensors/"
+  },
+  "C06": {
+    "title": "Bianisotropy: Omega (Ω) vs. Chiral (κ) Coupling",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/bianisotropy-omega-vs-chiral-coupling/"
+  },
+  "C07": {
+    "title": "Effective Medium Theory & Homogenization Validity",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/effective-medium-theory-homogenization-validity/"
+  },
+  "C08": {
+    "title": "Spatial Dispersion (k∥-Dependence of Surface Tensors)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/spatial-dispersion-k-dependence-of-surface-tensors/"
+  },
+  "C09": {
+    "title": "Individual Polarizability & Lattice Interaction Constant",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/individual-polarizability-lattice-interaction-constant/"
+  },
+  "C10": {
+    "title": "Artificial Magnetic Conductors (AMC) & High-Impedance Surfaces (HIS)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/artificial-magnetic-conductors-amc-high-impedance-surfaces-his/"
+  },
+  "C11": {
+    "title": "Babinet's Principle & Complementary Metasurfaces",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/babinet-s-principle-complementary-metasurfaces/"
+  },
+  "C12": {
+    "title": "Electric & Magnetic Dipole (Mie) Resonances",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/electric-magnetic-dipole-mie-resonances/"
+  },
+  "C13": {
+    "title": "Toroidal Dipoles & Non-Radiating Anapole Modes",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/toroidal-dipoles-non-radiating-anapole-modes/"
+  },
+  "C14": {
+    "title": "1st & 2nd Kerker Conditions & Huygens' Meta-Atoms",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/1st-2nd-kerker-conditions-huygens-meta-atoms/"
+  },
+  "C15": {
+    "title": "Temporal Coupled-Mode Theory (TCMT)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/temporal-coupled-mode-theory-tcmt/"
+  },
+  "C16": {
+    "title": "Fano Resonances & Asymmetric Line Shapes",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/fano-resonances-asymmetric-line-shapes/"
+  },
+  "C17": {
+    "title": "Floquet–Bloch Periodic Modal Expansion & Grating Lobes",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/floquetbloch-periodic-modal-expansion-grating-lobes/"
+  },
+  "C18": {
+    "title": "Wood–Rayleigh Anomalies & Surface-Wave Coupling",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/woodrayleigh-anomalies-surface-wave-coupling/"
+  },
+  "C19": {
+    "title": "Transmission-Line & Multi-Branch RLC Equivalent Circuit Modeling (ECM)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/transmission-line-multi-branch-rlc-equivalent-circuit-modeling/"
+  },
+  "C20": {
+    "title": "Foster's Reactance Theorem & Non-Foster Circuits",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/foster-s-reactance-theorem-non-foster-circuits/"
+  },
+  "C21": {
+    "title": "Characteristic Mode Analysis (CMA)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/characteristic-mode-analysis-cma/"
+  },
+  "C22": {
+    "title": "Conductor Skin Depth & Dielectric Loss Physics",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/conductor-skin-depth-dielectric-loss-physics/"
+  },
+  "C23": {
+    "title": "Generalized Snell's Law of Reflection & Refraction",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/generalized-snell-s-law-of-reflection-refraction/"
+  },
+  "C24": {
+    "title": "Resonant / Propagating Phase Control",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/resonant-propagating-phase-control/"
+  },
+  "C25": {
+    "title": "Pancharatnam–Berry (PB) Geometric Phase",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/pancharatnamberry-pb-geometric-phase/"
+  },
+  "C26": {
+    "title": "Truncated-Waveguide / Dielectric Pillar Phase",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/truncated-waveguide-dielectric-pillar-phase/"
+  },
+  "C27": {
+    "title": "Detour Phase & Amplitude-Phase Multiplexing",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/detour-phase-amplitude-phase-multiplexing/"
+  },
+  "C28": {
+    "title": "Local Periodic Approximation (LPA) & Breakdown Regime",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/local-periodic-approximation-lpa-breakdown-regime/"
+  },
+  "C29": {
+    "title": "Power-Conserving Anomalous Reflection/Refraction (Ω-Bianisotropy)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/power-conserving-anomalous-reflection-refraction-bianisotropy/"
+  },
+  "C30": {
+    "title": "Auxiliary Evanescent Surface Waves",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/auxiliary-evanescent-surface-waves/"
+  },
+  "C31": {
+    "title": "Supercells & Metagratings (Discrete Diffraction Engineering)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/supercells-metagratings-discrete-diffraction-engineering/"
+  },
+  "C32": {
+    "title": "Flat Lens / Reflectarray / Transmitarray Phase Synthesis",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/flat-lens-reflectarray-transmitarray-phase-synthesis/"
+  },
+  "C33": {
+    "title": "Orbital Angular Momentum (OAM) & Vortex Beams",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/orbital-angular-momentum-oam-vortex-beams/"
+  },
+  "C34": {
+    "title": "Jones Matrix Calculus (Linear & Circular Bases)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/jones-matrix-calculus-linear-circular-bases/"
+  },
+  "C35": {
+    "title": "Stokes Vectors, Poincaré Sphere & Mueller Matrices",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/stokes-vectors-poincare-sphere-mueller-matrices/"
+  },
+  "C36": {
+    "title": "Polarization Conversion Ratio (PCR) & Axial Ratio (AR)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/polarization-conversion-ratio-pcr-axial-ratio-ar/"
+  },
+  "C37": {
+    "title": "Point-Group Symmetry Algebra (C_2, C_3, C4, C_n)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/point-group-symmetry-algebra-c2-c3-c4-cn/"
+  },
+  "C38": {
+    "title": "Mirror / Inversion Symmetry Breaking & Intrinsic vs. Extrinsic Chirality",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/mirror-inversion-symmetry-breaking-intrinsic-vs-extrinsic-chirality/"
+  },
+  "C39": {
+    "title": "Circular Dichroism (CD) & Optical Activity (Gyrotropy)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/circular-dichroism-cd-optical-activity-gyrotropy/"
+  },
+  "C40": {
+    "title": "Asymmetric Transmission (Reciprocal Polarization Diode)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/asymmetric-transmission-reciprocal-polarization-diode/"
+  },
+  "C41": {
+    "title": "Lorentz Reciprocity Theorem",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/lorentz-reciprocity-theorem/"
+  },
+  "C42": {
+    "title": "Nonreciprocal Metasurface Mechanisms",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/nonreciprocal-metasurface-mechanisms/"
+  },
+  "C43": {
+    "title": "Free-Standing Thin-Sheet vs. Grounded (PEC-Backed) Absorbers",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/free-standing-thin-sheet-vs-grounded-pec-backed/"
+  },
+  "C44": {
+    "title": "Salisbury Screen & Quarter-Wave Interference Theory",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/salisbury-screen-quarter-wave-interference-theory/"
+  },
+  "C45": {
+    "title": "Jaumann & Multi-Layer Graded Absorbers",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/jaumann-multi-layer-graded-absorbers/"
+  },
+  "C46": {
+    "title": "Circuit-Analog (CA) & Multi-Resonant Metasurface Absorbers",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/circuit-analog-ca-multi-resonant-metasurface-absorbers/"
+  },
+  "C47": {
+    "title": "Critical Coupling & Coherent Perfect Absorption (CPA)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/critical-coupling-coherent-perfect-absorption-cpa/"
+  },
+  "C48": {
+    "title": "Oblique-Incidence TE/TM Splitting & Dielectric Refraction Stabilization",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/oblique-incidence-te-tm-splitting-dielectric-refraction-stabilization/"
+  },
+  "C49": {
+    "title": "Multi-Band vs. Continuous Broadband Absorption Budgeting",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/multi-band-vs-continuous-broadband-absorption-budgeting/"
+  },
+  "C50": {
+    "title": "Chessboard 180° Phase-Cancellation & Coding Diffusion Surfaces",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/chessboard-180-phase-cancellation-coding-diffusion-surfaces/"
+  },
+  "C51": {
+    "title": "Multi-Spectrum Stealth (Radar–IR–Optical) & Wavefront Cloaking",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/multi-spectrum-stealth-radariroptical-wavefront-cloaking/"
+  },
+  "C52": {
+    "title": "Phase vs. Group Delay & Group-Delay Dispersion (GDD)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/phase-vs-group-delay-group-delay-dispersion-gdd/"
+  },
+  "C53": {
+    "title": "Achromatic & Dispersion-Engineered Metasurface Design",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/achromatic-dispersion-engineered-metasurface-design/"
+  },
+  "C54": {
+    "title": "Nonlocal Metasurfaces & Momentum-Space (k-Domain) Filtering",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/nonlocal-metasurfaces-momentum-space-k-domain-filtering/"
+  },
+  "C55": {
+    "title": "Bound States in the Continuum (BICs) & Quasi-BICs",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/bound-states-in-the-continuum-bics-quasi-bics/"
+  },
+  "C56": {
+    "title": "Spoof Surface Plasmon Polaritons (SSPPs)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/spoof-surface-plasmon-polaritons-sspps/"
+  },
+  "C57": {
+    "title": "Modulated Surface-Impedance & Holographic Leaky-Wave Antennas",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/modulated-surface-impedance-holographic-leaky-wave-antennas/"
+  },
+  "C58": {
+    "title": "Propagating-to-Surface-Wave Conversion",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/propagating-to-surface-wave-conversion/"
+  },
+  "C59": {
+    "title": "Metasurface Superstrates, EBG & MIMO Mutual-Coupling Decoupling",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/metasurface-superstrates-ebg-mimo-mutual-coupling-decoupling/"
+  },
+  "C60": {
+    "title": "Near-Field Beamfocusing & Fresnel-Zone Wavefronts",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/near-field-beamfocusing-fresnel-zone-wavefronts/"
+  },
+  "C61": {
+    "title": "Digital Coding Metasurfaces & Spatial Information Entropy",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/digital-coding-metasurfaces-spatial-information-entropy/"
+  },
+  "C62": {
+    "title": "Phase-Quantization Theory (Gain Loss & Parasitic Lobes)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/phase-quantization-theory-gain-loss-parasitic-lobes/"
+  },
+  "C63": {
+    "title": "Active RF Tuning Hardware Models (PIN, Varactor, RF-MEMS)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/active-rf-tuning-hardware-models-pin-varactor-rf/"
+  },
+  "C64": {
+    "title": "Tunable Functional Materials (VO₂, GST, Graphene, Liquid Crystals)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/tunable-functional-materials-vo2-gst-graphene-liquid-crystals/"
+  },
+  "C65": {
+    "title": "Amplitude–Phase Coupled Reflection Models",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/amplitudephase-coupled-reflection-models/"
+  },
+  "C66": {
+    "title": "RIS Cascaded Channel & Product-Distance Path Loss",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/ris-cascaded-channel-product-distance-path-loss/"
+  },
+  "C67": {
+    "title": "Passive Channel Estimation & Sub-Surface Grouping",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/passive-channel-estimation-sub-surface-grouping/"
+  },
+  "C68": {
+    "title": "Time-Modulated & Space-Time-Coding (STC) Metasurfaces",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/time-modulated-space-time-coding-stc-metasurfaces/"
+  },
+  "C69": {
+    "title": "Synthetic Doppler Shifts & Time-Domain Nonreciprocity",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/synthetic-doppler-shifts-time-domain-nonreciprocity/"
+  },
+  "C70": {
+    "title": "Direct Baseband-to-RF Wave-Domain Modulation",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/direct-baseband-to-rf-wave-domain-modulation/"
+  },
+  "C71": {
+    "title": "Stacked Intelligent Metasurfaces (SIM) & Analog Wave-Domain Computing",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/stacked-intelligent-metasurfaces-sim-analog-wave-domain-computing/"
+  },
+  "C72": {
+    "title": "Frequency-Diverse & Dynamic Apertures for Computational Microwave Imaging",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/frequency-diverse-dynamic-apertures-for-computational-microwave-imaging/"
+  },
+  "C73": {
+    "title": "Full-Wave Unit-Cell Solvers (FEM, FDTD, MoM, RCWA)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/full-wave-unit-cell-solvers-fem-fdtd-mom/"
+  },
+  "C74": {
+    "title": "Floquet Port Setup, De-Embedding & Master/Slave Boundaries",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/floquet-port-setup-de-embedding-master-slave-boundaries/"
+  },
+  "C75": {
+    "title": "Effective Parameter & GSTC Susceptibility Retrieval",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/effective-parameter-gstc-susceptibility-retrieval/"
+  },
+  "C76": {
+    "title": "Multiscale Full-Array Modeling (SCT, CBFM, Macro-Basis Functions)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/multiscale-full-array-modeling-sct-cbfm-macro-basis/"
+  },
+  "C77": {
+    "title": "Adjoint Variable Method & Topology Optimization",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/adjoint-variable-method-topology-optimization/"
+  },
+  "C78": {
+    "title": "Forward Surrogate Modeling & One-to-Many Inverse Non-Uniqueness",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/forward-surrogate-modeling-one-to-many-inverse-non/"
+  },
+  "C79": {
+    "title": "Tandem Networks, cVAEs, GANs & Diffusion for EM Inverse Design",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/tandem-networks-cvaes-gans-diffusion-for-em-inverse/"
+  },
+  "C80": {
+    "title": "Physics-Informed Neural Networks (PINNs) & Maxwell Residual Losses",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/physics-informed-neural-networks-pinns-maxwell-residual-losses/"
+  },
+  "C81": {
+    "title": "End-to-End Hardware + Computational Reconstruction Co-Design",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/end-to-end-hardware-computational-reconstruction-co-design/"
+  },
+  "C82": {
+    "title": "Fabrication-Tolerance & Erosion/Dilation Robust Optimization",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/fabrication-tolerance-erosion-dilation-robust-optimization/"
+  },
+  "C83": {
+    "title": "Finite-Array Truncation, Edge Diffraction & cos θ Foreshortening",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/finite-array-truncation-edge-diffraction-cos-foreshortening/"
+  },
+  "C84": {
+    "title": "Free-Space VNA Measurement, Calibration & Time-Domain Gating",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/concepts/free-space-vna-measurement-calibration-time-domain-gating/"
+  },
+  "L01": {
+    "title": "Rozanov Causal Thickness–Bandwidth Limit",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/rozanov-causal-thicknessbandwidth-limit/"
+  },
+  "L02": {
+    "title": "Bode–Fano Broadband Matching Limit",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/bodefano-broadband-matching-limit/"
+  },
+  "L03": {
+    "title": "Chu–Harrington–Gustafsson Electrically Small Resonator Q Limit",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/chuharringtongustafsson-electrically-small-resonator-q-limit/"
+  },
+  "L04": {
+    "title": "Floquet Grating-Lobe & Spatial Nyquist Limit",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/floquet-grating-lobe-spatial-nyquist-limit/"
+  },
+  "L05": {
+    "title": "Local Power-Conservation Bound for Anomalous Reflection/Refraction",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/local-power-conservation-bound-for-anomalous-reflection-refraction/"
+  },
+  "L06": {
+    "title": "Free-Standing Electric Sheet 50% Absorption Limit",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/free-standing-electric-sheet-50-absorption-limit/"
+  },
+  "L07": {
+    "title": "Delay–Bandwidth–Aperture Limit (Achromatic Metalens Bound)",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/delaybandwidthaperture-limit-achromatic-metalens-bound/"
+  },
+  "L08": {
+    "title": "Overlapping-Channels Minimum Thickness Limit (\"Why Optics Needs Thickness\")",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/overlapping-channels-minimum-thickness-limit-why-optics-needs/"
+  },
+  "L09": {
+    "title": "Lorentz Reciprocity & Unitarity Constraints",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/lorentz-reciprocity-unitarity-constraints/"
+  },
+  "L10": {
+    "title": "Digital Phase-Quantization Efficiency & Sidelobe Bound",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/digital-phase-quantization-efficiency-sidelobe-bound/"
+  },
+  "L11": {
+    "title": "Snoek's Ferromagnetic Permeability–Frequency Limit",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/snoek-s-ferromagnetic-permeabilityfrequency-limit/"
+  },
+  "L12": {
+    "title": "Local Conservation & Optical-Response Bounds in Absorptive Media",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/local-conservation-optical-response-bounds-in-absorptive-media/"
+  },
+  "L13": {
+    "title": "Total Quality Factor & Ohmic/Dielectric Loss Ceiling",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/total-quality-factor-ohmic-dielectric-loss-ceiling/"
+  },
+  "L14": {
+    "title": "Electromagnetic Information Theory (EIT) Spatial DoF & Rayleigh Distance Bound",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/electromagnetic-information-theory-eit-spatial-dof-rayleigh-distance/"
+  },
+  "L15": {
+    "title": "Finite-Aperture Truncation & Inverse-Design Feasibility/Robustness Pareto Front",
+    "url": "https://aamirrashid431-hash.github.io/metapedia/limits/finite-aperture-truncation-inverse-design-feasibility-robustness-pareto/"
+  }
+}
